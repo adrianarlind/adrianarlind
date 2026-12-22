@@ -1,7 +1,7 @@
 <h1 align="center">Adrian Arlind</h1>
 
 <p align="center">
-  <strong>Security Engineer · System Administrator</strong><br>
+  <strong>Security Consultant / Engineer · System Administrator</strong><br>
   Cloud Security · AppSec · API Security
 </p>
 
