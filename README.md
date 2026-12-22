@@ -1,14 +1,29 @@
-# Hi, I'm Adrian 👋
+<h1 align="center">Adrian Arlind</h1>
 
-**Security Engineer & System Administrator**
+<p align="center">
+  <strong>Security Engineer · System Administrator</strong><br>
+  Cloud Security · AppSec · API Security
+</p>
 
-I work across cloud, application, and API security. My background is in infrastructure and operations, and I use Python and PowerShell to automate repeatable tasks.
+---
 
-### What I work on
+I work in security with a background in infrastructure and operations.
+I use Python and PowerShell to automate recurring tasks across Windows and Linux.
 
-- **Security** · Cloud security, AppSec, API security, and governance
-- **Automation** · Python, PowerShell, Bash, and SQL
-- **Infrastructure** · Windows, Linux, Docker, and TrueNAS
-- **Local AI** · Running models locally and building workflows with Ollama
+### What I'm exploring
 
-I'm pursuing an M.Sc. in Information Systems (*Wirtschaftsinformatik*) at FernUniversität in Hagen.
+I'm experimenting with local AI workflows using Ollama, with a focus on
+running models on my own hardware and integrating them into everyday automation.
+
+### Tools & technologies
+
+| Area | Focus |
+| --- | --- |
+| **Security** | Cloud security, application security, API security, governance |
+| **Automation** | Python, PowerShell, Bash, SQL |
+| **Infrastructure** | Windows, Linux, Docker, TrueNAS |
+| **Local AI** | Ollama, self-hosted models |
+
+### Education
+
+**M.Sc. Information Systems (Wirtschaftsinformatik)** · FernUniversität in Hagen · In progress
