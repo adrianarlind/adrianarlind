@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Adrian 👋
 
-<!--
-**adrianarlind/adrianarlind** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Security Engineer & System Administrator**
 
-Here are some ideas to get you started:
+I work across cloud, application, and API security. My background is in infrastructure and operations, and I use Python and PowerShell to automate repeatable tasks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+
+- **Security** · Cloud security, AppSec, API security, and governance
+- **Automation** · Python, PowerShell, Bash, and SQL
+- **Infrastructure** · Windows, Linux, Docker, and TrueNAS
+- **Local AI** · Running models locally and building workflows with Ollama
+
+I'm pursuing an M.Sc. in Information Systems (*Wirtschaftsinformatik*) at FernUniversität in Hagen.
